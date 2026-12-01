@@ -53,3 +53,16 @@ docs/                   Architecture and operating notes
 4. Agent either answers with citations or drafts a Jira ticket.
 5. Jira creation is blocked until the user confirms with `confirm`.
 
+# agent-platform
+
+A public project by DaCameraGirl.
+
+## Live demo
+
+No live demo is documented in the repository inventory.
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
